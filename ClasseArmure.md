@@ -1,0 +1,1 @@
+Chaque point de classe d'armure qu'un personnage possède réduit les dommages qu'il reçoit de 1.
