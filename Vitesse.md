@@ -1,0 +1,2 @@
+La vitesse sert à obtenir plus d'opportunités pour effectuer des [Actions](https://github.com/BenjaminLaprise/Kromrak/wiki/Action) lors d'un combat.\
+Par défaut, chaque personnage gagne 3 points sur leurs 
