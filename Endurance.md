@@ -1,0 +1,1 @@
+L'endurance, pour l'instant, permets de porter des objets plus lourd, et donne des resistances aux malus.\ Elle devrait peut-être simplement prendre la place de la vitalité?
