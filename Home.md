@@ -1,6 +1,7 @@
-C'est l'heure du Kromraki!
+It's Kromraki time!
 
-Concepts de base:
+Base concepts:
+
 * [[Character]]
 * [[Stat]]
 * [[Item]]
