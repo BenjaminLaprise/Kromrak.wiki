@@ -1,3 +1,3 @@
-La jauge d'action est influencée par la [Speed](https://github.com/BenjaminLaprise/Kromrak/wiki/Speed) et permets d'ordonner les tours des [Character](https://github.com/BenjaminLaprise/Kromrak/wiki/Character) lors d'un [Fight](https://github.com/BenjaminLaprise/Kromrak/wiki/Fight).\
+La jauge d'action est influencée par la [Speed](https://github.com/BenjaminLaprise/Kromrak/wiki/Speed) et permets d'ordonner les tours des [Character](https://github.com/BenjaminLaprise/Kromrak/wiki/Character) lors d'un [Battle](https://github.com/BenjaminLaprise/Kromrak/wiki/Battle).\
 Elle s'incrémente jusqu'à 100 par coup de [Speed](https://github.com/BenjaminLaprise/Kromrak/wiki/Speed)+3.\
 Lorsqu'un ou plusieurs [Character](https://github.com/BenjaminLaprise/Kromrak/wiki/Character) ont plus de 100, ils jouent selon celui qui a le plus de points dans la jauge d'action, perdant 100 points d'actions après leurs tours.
