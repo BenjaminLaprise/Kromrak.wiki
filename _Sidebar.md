@@ -1,1 +1,3 @@
-Wowzer
+[[Character]]\
+[[Stat]]\
+[[Item]]\
