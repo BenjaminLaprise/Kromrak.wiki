@@ -1,8 +1,8 @@
 Il y a 7 Stats principal:
-* [PDV - Vitalité](https://github.com/BenjaminLaprise/Kromrak/wiki/Vitalité)
-* [FOR - Force](https://github.com/BenjaminLaprise/Kromrak/wiki/Force)
-* [DEX - Dexterité](https://github.com/BenjaminLaprise/Kromrak/wiki/Dexterité)
+* [VIT - Vitality](https://github.com/BenjaminLaprise/Kromrak/wiki/Vitality)
+* [STR - Strength](https://github.com/BenjaminLaprise/Kromrak/wiki/Strength)
+* [DEX - Dexterity](https://github.com/BenjaminLaprise/Kromrak/wiki/Dexterity)
 * [INT - Intelligence](https://github.com/BenjaminLaprise/Kromrak/wiki/Intelligence)
-* [VIT - Vitesse](https://github.com/BenjaminLaprise/Kromrak/wiki/Vitesse)
+* [SPD - Speed](https://github.com/BenjaminLaprise/Kromrak/wiki/Speed)
 * [END - Endurance](https://github.com/BenjaminLaprise/Kromrak/wiki/Endurance)
-* [CA  - Classe d'armure](https://github.com/BenjaminLaprise/Kromrak/wiki/ClasseArmure)
+* [AC  - Armor Class](https://github.com/BenjaminLaprise/Kromrak/wiki/ArmorClass)
