@@ -1,8 +1,8 @@
 C'est l'heure du Kromraki!
 
 Concepts de base:
-* [Personnage](https://github.com/BenjaminLaprise/Kromrak/wiki/Personnage)
+* [Character](https://github.com/BenjaminLaprise/Kromrak/wiki/Character)
 * [Stat](https://github.com/BenjaminLaprise/Kromrak/wiki/Stat)
-* [Objet](https://github.com/BenjaminLaprise/Kromrak/wiki/Objet)
+* [Item](https://github.com/BenjaminLaprise/Kromrak/wiki/Item)
 * [Map](https://github.com/BenjaminLaprise/Kromrak/wiki/Map)
-* [Combat](https://github.com/BenjaminLaprise/Kromrak/wiki/Combat)
+* [Battle](https://github.com/BenjaminLaprise/Kromrak/wiki/Battle)
