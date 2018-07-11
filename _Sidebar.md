@@ -1,4 +1,4 @@
-[[Main|]]\
+[[Home||WhyIsThisPartOfTheURLNescessary]]\
 [[Character]]\
 [[Stat]]\
 [[Item]]
