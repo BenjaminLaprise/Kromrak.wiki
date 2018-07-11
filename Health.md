@@ -1,1 +1,1 @@
-Si ça tombe à 0, tu meurs. La vie ne peut jamais être plus élevée que la [Vitality](https://github.com/BenjaminLaprise/Kromrak/wiki/Vitality).
+Si ça tombe à 0, tu meurs. La vie ne peut jamais être plus élevée que la [[Vitality]].
