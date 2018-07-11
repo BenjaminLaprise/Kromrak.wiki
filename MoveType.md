@@ -1,6 +1,6 @@
-[Moves](https://github.com/BenjaminLaprise/Kromrak/wiki/Move) can have an unlimited amount of types.
+[[Moves]] can have an unlimited amount of types.
 
-These two main groups of types will be present at least once on each [Moves](https://github.com/BenjaminLaprise/Kromrak/wiki/Move):
+These two main groups of types will be present at least once on each [[Moves]]:
 
 * Purpose:
   * Light/Heavy Damage - Any move that deals damage to any character
@@ -12,4 +12,4 @@ These two main groups of types will be present at least once on each [Moves](htt
   * Physical - Any move that takes it's powers from physical strength
 
 
-More specific, rare types may exist on [Moves](https://github.com/BenjaminLaprise/Kromrak/wiki/Move).
+More specific, rare types may exist on [[Moves]].
