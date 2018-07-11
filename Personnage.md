@@ -1,2 +1,2 @@
-Un personnage possède des [Stats](https://github.com/BenjaminLaprise/Kromrak/wiki/Stat), des [Équipements](https://github.com/BenjaminLaprise/Kromrak/wiki/Équipement) and can use [Moves](https://github.com/BenjaminLaprise/Kromrak/wiki/Moves).\
+Un personnage possède des [Stats](https://github.com/BenjaminLaprise/Kromrak/wiki/Stat), des [Équipements](https://github.com/BenjaminLaprise/Kromrak/wiki/Équipement) and can use [Moves](https://github.com/BenjaminLaprise/Kromrak/wiki/Move).\
 [Kromrak](https://github.com/BenjaminLaprise/Kromrak/wiki/Kromrak), tout comme les [Ennemis](https://github.com/BenjaminLaprise/Kromrak/wiki/Ennemi), sont des Personnages.
