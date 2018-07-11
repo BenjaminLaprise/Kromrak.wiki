@@ -1,3 +1,3 @@
 Elle influence le nombre de points de vie maximum qu'un personnage peut avoir.\
-Un gain de vitalité ne fait pas monter la [Life](https://github.com/BenjaminLaprise/Kromrak/wiki/Life) d'un personnage.\
-Si la vitalité descends sous le nombre de [Life](https://github.com/BenjaminLaprise/Kromrak/wiki/Life) d'un personnage, sa [Life](https://github.com/BenjaminLaprise/Kromrak/wiki/Life) est automatiquement réajustée au nombre de vitalité de ce personnage.
+Un gain de vitalité ne fait pas monter la [Health](https://github.com/BenjaminLaprise/Kromrak/wiki/Health) d'un personnage.\
+Si la vitalité descends sous le nombre de [Health](https://github.com/BenjaminLaprise/Kromrak/wiki/Health) d'un personnage, sa [Health](https://github.com/BenjaminLaprise/Kromrak/wiki/Health) est automatiquement réajustée au nombre de vitalité de ce personnage.
