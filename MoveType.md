@@ -11,5 +11,7 @@ These two main groups of types will be present at least once on each [[Moves|Mov
   * Magical - Any move that takes it's powers from magic
   * Physical - Any move that takes it's powers from physical strength
 
+There are other important move types:
+* Counter - These moves are chosen when a [[character]] must [[counter]], instead of during their turn.
 
 More specific, rare types may exist on [[Moves|Move]].
