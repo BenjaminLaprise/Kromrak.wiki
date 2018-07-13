@@ -1,0 +1,1 @@
+When a character's [[Counter Bar|CounterBar]] is at it's maximum, they can use one of their [[Moves|Move]] with the [[Move Tag|MoveTag]] "counter". They cannot choose targets while using counters, since counters have predetermined targets. Their [[Counter Bar|CounterBar]] will then be reduced by it's maximum.
