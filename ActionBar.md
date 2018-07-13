@@ -1,2 +1,2 @@
-The action bar is influenced by [[Speed]]. It allows [[Characters|Character]] to play their turn once full, during a [[Battle]], once it is at it's maximum. After the [[Character]]'s turn, it reduces itself by it's maximum.\
+The action bar is influenced by [[Speed]]. It allows [[Characters|Character]] to play their turn once full, during a [[Battle]]. After the [[Character]]'s turn, it reduces itself by it's maximum.\
 If two [[Characters|Character]] both reach the action bar maximum during one speed check round, the one with the most points in their action bar plays their turn first.
