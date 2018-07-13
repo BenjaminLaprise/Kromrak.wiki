@@ -1,3 +1,2 @@
-La jauge d'action est influencée par la [[Speed]] et permets d'ordonner les tours des [[Character]] lors d'un [[Battle]].\
-Elle s'incrémente jusqu'à 100 par coup de [[Speed]]+3.\
-Lorsqu'un ou plusieurs [[Character]] ont plus de 100, ils jouent selon celui qui a le plus de points dans la jauge d'action, perdant 100 points d'actions après leurs tours.
+The action bar is influenced by [[Speed]]. It allows [[Characters|Character]] to play their turn once full, during a [[Battle]], once it is at it's maximum. After the [[Character]]'s turn, it reduces itself by it's maximum.\
+If two [[Characters|Character]] both reach the action bar maximum during one speed check round, the one with the most points in their action bar plays their turn first.
