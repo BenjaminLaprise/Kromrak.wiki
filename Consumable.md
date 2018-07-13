@@ -1,0 +1,1 @@
+Consumables are [[Items|Item]] that have a one-time use. They can be used while exploring, during [[Battles|Battle]], or [[Events|Event]].
