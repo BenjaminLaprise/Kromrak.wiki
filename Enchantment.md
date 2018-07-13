@@ -1,0 +1,2 @@
+Enchantments are special bonuses that randomly appear on [[Equipment]] pieces.\
+They can give more base [[Stats|Stat]] than what usually would be on the [[Equipment]], special, unique bonuses, or even [[Moves|Move]], as long as they're worn.
