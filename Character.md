@@ -1,2 +1,2 @@
-Un personnage possède des [[Stats|Stat]], des [[Equipments|Equipment]] and can use [[Moves|Move]].\
-[[Kromrak]], tout comme les [[Enemy]], sont des Personnages.
+A character possesses [[Stats|Stat]], [[Equipments|Equipment]] and can use [[Moves|Move]].\
+Both [[Kromrak]] and [[Enemies|Enemy]] are characters.
