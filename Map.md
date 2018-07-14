@@ -1,0 +1,2 @@
+The world map is the hub between locations. From there, the player can access their inventory and stats, then choose the next [[Location]] they wish to go to.\
+[[Locations|Location]] can be discovered while exploring to and from other [[Locations|Location]] or within one during [[Events|Event]], or as a [[Quest]] reward. They are linked together by paths on the World Map, which sometimes causes Events to happen when traveled upon
