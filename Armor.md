@@ -1,5 +1,5 @@
 Armor are a type of [[Equipment]].\
-They grant the user [[Stats|Stat]]. When enchanted, these items may also grant special effects or [[Moves|Move]].\
+They grant the user [[Stats|Stat]]. When enchanted, these items may also grant special effects or [[Moves|Move]].
 
 The different types of Armor pieces are:
 * Chestplate
