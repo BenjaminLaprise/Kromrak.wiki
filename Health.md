@@ -1,2 +1,2 @@
-A character dies at 0 Health.\
-A character's maximum Health is influenced by their [[Vitality]].
+A [[Character]] dies at 0 Health.\
+A [[Character]]'s maximum Health is influenced by their [[Vitality]].
