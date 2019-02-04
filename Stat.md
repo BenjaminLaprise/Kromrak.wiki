@@ -1,4 +1,4 @@
-Il y a 7 Stats principal:
+There are 7 main stats:
 * [[VIT - Vitality|Vitality]]
 * [[STR - Strength|Strength]]
 * [[DEX - Dexterity|Dexterity]]
