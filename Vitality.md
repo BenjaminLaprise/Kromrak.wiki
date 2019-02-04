@@ -1,3 +1,3 @@
-Elle influence le nombre de points de vie maximum qu'un personnage peut avoir.\
-Un gain de vitalité ne fait pas monter la [[Health]] d'un personnage.\
-Si la vitalité descends sous le nombre de [[Health]] d'un personnage, sa [[Health]] est automatiquement réajustée au nombre de vitalité de ce personnage.
+A character's Vitality is it's maximum number of [[Health]].\
+Gaining Vitality does not increase [[Health]].\
+If Vitality becomes lower than a character's current [[Health]], their [[Health]] is lowered to match their new Vitality.
