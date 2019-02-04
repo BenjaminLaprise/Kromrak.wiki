@@ -1,5 +1,5 @@
-Les objets sont tout ce qu'un personnage peut transporter sur lui-même.\
-Les différents types d'objets sont:
+An item is anything any character can carry within their [[Inventory]].\
+Item categories include:
 * [[Equipment]]
 * [[Consumable]]
 * [[Valuable]]
