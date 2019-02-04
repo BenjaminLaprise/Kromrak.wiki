@@ -1,1 +1,2 @@
-Si ça tombe à 0, tu meurs. La Health ne peut jamais être plus élevée que la [[Vitality]].
+A character dies at 0 Health.
+A character's maximum Health is influenced by their [[Vitality]].
